@@ -1,0 +1,99 @@
+
+/*
+Suresh Shrestha
+Module 10.2 Assignment
+12/12/2026
+
+Description: This stylesheet provides reusable CSS
+for the student registration form and JSON result page.
+*/
+
+/* Style the page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+/* Style the container */
+.container {
+    width: 600px;
+    max-width: 90%;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+/* Style the main heading */
+h1 {
+    color: darkblue;
+    text-align: center;
+}
+
+/* Style the form labels */
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+/* Style the input fields */
+input:not([type="radio"]), select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* Style the radio buttons */
+.radio-group {
+    margin-top: 10px;
+}
+
+.radio-group label {
+    display: inline;
+}
+
+/* Style the submit button */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: darkblue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: navy;
+}
+
+/* Style the JSON output */
+pre {
+    background-color: #eeeeee;
+    padding: 20px;
+    border-radius: 5px;
+    line-height: 1.5;
+    overflow-x: auto;
+}
+
+/* Style the success message */
+.success {
+    color: green;
+}
+
+/* Style the error message */
+.error {
+    color: red;
+}
+
+/* Style the navigation link */
+a {
+    color: darkblue;
+}
